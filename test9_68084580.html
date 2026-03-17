@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICT12267 - Movie Web App</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#"><img src="https://www.spu.ac.th/fac/it/resource/theme/re-it62/img/logo-sit.png" alt="Logo" height="40"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" data-bs-toggle="dropdown">ภาพยนตร์</a>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><a class="dropdown-item" href="#">ล้วงลับเวทีลวง</a></li>
+                            <li><a class="dropdown-item" href="#">เซลล์ขยันพันธุ์เดือด</a></li>
+                            <li><a class="dropdown-item" href="#">Gundam Seed Freedom</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#about">เกี่ยวกับเรา</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">ติดต่อเรา</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="banner">
+        <div class="container text-center text-white">
+            <h1 class="display-4 fw-bold">สัมผัสโลกของภาพยนตร์สุดมันส์</h1>
+            <p class="lead">รวมทุกความบันเทิงระดับโลกไว้ในที่เดียว</p>
+        </div>
+    </header>
+
+    <section class="container my-5" id="movies">
+        <h2 class="text-center mb-4 text-white">ภาพยนตร์แนะนำ</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card movie-card h-100">
+                    <img src="https://files.thaiware.site/movie/2025-02/images-poster/250211120443XZ8.jpg" class="card-img-top" alt="Movie 1">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">ล้วงลับเวทีลวง</h5>
+                        <button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#modalMovie1">ดูรายละเอียด</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card movie-card h-100">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK-ErAAAU-cWovjtkipVnf-wV8kBXXgUzCsg&s" class="card-img-top" alt="Movie 2">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">เซลล์ขยันพันธุ์เดือด</h5>
+                        <button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#modalMovie2">ดูรายละเอียด</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card movie-card h-100">
+                    <img src="https://news.dexclub.com/wp-content/uploads/2024/08/SEED-Freedom-Special-Edition-Theater.jpg" class="card-img-top" alt="Movie 3">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Gundam Seed Freedom</h5>
+                        <button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#modalMovie3">ดูรายละเอียด</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal fade" id="modalMovie1" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <section class="bg-light py-5" id="about">
+        <div class="container text-center">
+            <h2>เกี่ยวกับเรา</h2>
+            <p class="mt-3">MovieTime คือแพลตฟอร์มรีวิวและรวบรวมข้อมูลภาพยนตร์ที่ใหญ่ที่สุด เรามุ่งเน้นการส่งต่อความสุขผ่านหน้าจอให้แก่คนรักหนังทุกคน</p>
+        </div>
+    </section>
+
+    <section class="container my-5 text-white" id="contact">
+        <h2 class="text-center mb-4">ติดต่อเรา</h2>
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <form class="bg-dark p-4 rounded shadow">
+                    <div class="mb-3">
+                        <label class="form-label">ชื่อ-นามสกุล</label>
+                        <input type="text" class="form-control" placeholder="กรอกชื่อของคุณ">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">อีเมล</label>
+                        <input type="email" class="form-control" placeholder="example@mail.com">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">ข้อความ</label>
+                        <textarea class="form-control" rows="4" placeholder="พิมพ์ข้อความที่นี่..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">ส่งข้อมูล</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-4 mt-5 border-top border-secondary">
+        <div class="container text-center">
+            <div class="mb-3">
+                <a href="https://facebook.com" class="text-white mx-2 fs-3"><i class="fab fa-facebook"></i></a>
+                <a href="https://instagram.com" class="text-white mx-2 fs-3"><i class="fab fa-instagram"></i></a>
+                <a href="https://line.me" class="text-white mx-2 fs-3"><i class="fab fa-line"></i></a>
+            </div>
+            <p class="mb-0">© 2025 Movie By 68084580</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

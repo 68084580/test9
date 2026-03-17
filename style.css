@@ -1,0 +1,49 @@
+body {
+    background-color: #1a1a1a; /* พื้นหลังสีเข้มสไตล์แอปหนัง */
+    font-family: 'Sarabun', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    background-color: rgba(45, 20, 35, 0.9) !important;
+}
+
+/* Banner */
+.banner {
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6)), 
+                url('https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?q=80&w=2070');
+    background-size: cover;
+    background-position: center;
+    height: 450px;
+    display: flex;
+    align-items: center;
+}
+
+/* Movie Card */
+.movie-card {
+    background-color: #2b2b2b;
+    border: none;
+    color: white;
+    transition: transform 0.3s;
+}
+
+.movie-card:hover {
+    transform: translateY(-10px);
+}
+
+.card-img-top {
+    object-fit: cover;
+    height: 400px;
+}
+
+/* Modal */
+.modal-content {
+    background-color: #f8f9fa;
+    border-radius: 15px;
+}
+
+/* Footer Icon Hover */
+footer i:hover {
+    color: #e50914;
+    transition: 0.3s;
+}
